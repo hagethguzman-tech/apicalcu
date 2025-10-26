@@ -1,0 +1,19 @@
+{
+  "name": "apicalcu",
+  "version": "1.0.0",
+  "description": "mi primer api en node",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hagethguzman-tech/apicalcu.git"
+  },
+  "author": "Hageth",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hagethguzman-tech/apicalcu/issues"
+  },
+  "homepage": "https://github.com/hagethguzman-tech/apicalcu#readme"
+}
