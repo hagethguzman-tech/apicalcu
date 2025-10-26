@@ -15,5 +15,9 @@
   "bugs": {
     "url": "https://github.com/hagethguzman-tech/apicalcu/issues"
   },
-  "homepage": "https://github.com/hagethguzman-tech/apicalcu#readme"
+  "homepage": "https://github.com/hagethguzman-tech/apicalcu#readme",
+  "keywords": [],
+  "dependencies": {
+    "express": "^4.21.2"
+  }
 }
